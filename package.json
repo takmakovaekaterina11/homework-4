@@ -1,0 +1,15 @@
+{
+  "name": "homework-4",
+  "version": "1.0.0",
+  "description": "Консольный калькулятор на TypeScript: получает записанные в `index.ts` заказы,\r считает подытог, доставку, доплату за срочность и итог, печатает результат в консоль.\r Для корректного заказа печатается расчёт, для некорректного — причина ошибки.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "7.0.2"
+  }
+}
