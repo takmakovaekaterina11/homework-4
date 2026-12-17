@@ -51,10 +51,10 @@ const orders: Order[] = [
   { name: "Набор стикеров", price: 250, quantity: 4, delivery: "pickup", urgent: false },
   { name: "Футболка", price: 1200, quantity: 2, delivery: "courier", urgent: true },
   { name: "Значок", price: 150, quantity: 0, delivery: "pickup", urgent: false },
-  { name: "Плакат", price: -100, quantity: 1, delivery: "courier", urgent: false },
+  { name: "Плакат", price: -100, quantity: 1, delivery: "courier", urgent: false },  
 ];
 
 for (const order of orders) {
-    console.log(order);
+    
   printOrder(order);
 }
